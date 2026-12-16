@@ -1,5 +1,5 @@
 module.exports = {
-  url: "https://myma.net",
+  url: "https://agent.myma.net",
   name: "myMA",
   buildDate: new Date().toISOString().slice(0, 10),
   blogPageSize: 15,
